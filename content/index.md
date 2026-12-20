@@ -5,32 +5,32 @@ tags: [publish]
 
 <div class="edit-bar"><a href="obsidian://open?path=C%3A%2FUsers%2Fdylxn%2Fbrain%2FHome.md">Edit this note in Obsidian</a><span class="sep">·</span><a href="obsidian://new?vault=brain&file=Inbox%2F2026-12-20-thought">New note</a><span class="sep">·</span><a href="obsidian://open?vault=brain">Open the vault</a></div>
 
-Your second brain. You put things in one folder; a robot sorts them while you sleep.
+Put a thought in **Inbox**. That is the whole job.
 
-## The only three things you need
+Next morning, open **Today**. That is the second half of the job.
 
-| Where | What it is for |
+## The folders
+
+| Folder | What it is |
 |---|---|
-| **Inbox** | Anything you want to keep. A thought, a link, half a sentence. New notes already land here. |
-| **Projects** | One folder per project or idea you are chasing. The robot fills it for you. |
-| **Today** | What the robot worked out last night. Read it with your coffee. |
+| **Inbox** | Where you write. Anything at all. |
+| **Philosophy · History · Health · Biohacking · AI** | Your topics. The robot puts notes in them, in subfolders it makes itself. |
+| **Sources** | Articles it downloaded. You never need to open it. |
+| **Today** | Last night's page. |
 
-Inside a project you will find exactly three things, and you only ever write in the first:
+## Three rules
 
-- `raw/` — things you drop there yourself (optional; the robot reads it)
-- `notes/` — the robot's small notes, one idea each
-- `thread.md` — the robot's long version, the one that keeps growing
-
-## Every night at 11pm
-
-The robot reads everything in **Inbox**, works out which project it belongs to, splits it into
-small notes, connects them to the notes already there, and writes **Today**.
-
-## Your whole job
-
-1. Write something in **Inbox**.
+1. Write in **Inbox**.
 2. Close the laptop.
+3. Read **Today** in the morning.
 
-## If you want something on this website
+## Want a new topic?
 
-Tag the note `publish`. Untagged stays private, always.
+Make a folder. Name it whatever you like — `Cars`, `Music`, `Work`. The robot will start using it
+the same night.
+
+## Why it stays tidy
+
+Every note the robot writes is dated (`2026-12-20-something.md`), lives in the folder that fits,
+and links to the notes around it. You never file anything. You never rename anything. You never
+clean anything up.
