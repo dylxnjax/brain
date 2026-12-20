@@ -3,8 +3,6 @@ title: BRAIN
 tags: [publish]
 ---
 
-<div class="edit-bar"><a href="obsidian://open?path=C%3A%2FUsers%2Fdylxn%2Fbrain%2FHome.md">Edit this note in Obsidian</a><span class="sep">·</span><a href="obsidian://new?vault=brain&file=Inbox%2F2026-12-20-thought">New note</a><span class="sep">·</span><a href="obsidian://open?vault=brain">Open the vault</a></div>
-
 Put a thought in **Inbox**. That is the whole job.
 
 Next morning, open **Today**. That is the second half of the job.
