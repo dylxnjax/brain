@@ -6,7 +6,7 @@ configuration:
   enablePopovers: true
   prefetch: viewport
   locale: en-US
-  baseUrl: brain.local
+  baseUrl: dylxnjax.github.io/brain
   ignorePatterns:
     - private
     - templates
@@ -112,7 +112,7 @@ plugins:
   - source: "@quartz-community/og-image"
     enabled: true
   - source: "@quartz-community/cname"
-    enabled: true
+    enabled: false
   - source: "@quartz-community/canvas-page"
     enabled: true
   - source: "@quartz-community/content-page"
