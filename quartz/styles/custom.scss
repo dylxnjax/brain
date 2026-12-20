@@ -1,0 +1,134 @@
+@use "./variables.scss" as *;
+
+// ---------------------------------------------------------------------------
+// BRAIN — deep black + red, graph-first
+// ---------------------------------------------------------------------------
+
+// pure black canvas everywhere a background could leak through
+html,
+body {
+  background: #000000;
+}
+
+.page {
+  background: transparent;
+}
+
+// ---- hero graph on the landing page -------------------------------------
+// The graph plugin renders <div class="graph"> inside the centre column when
+// its condition is `is-index`; give that one height instead of the 250px sidebar size.
+.center .graph {
+  margin: 0 0 2rem;
+}
+
+.center .graph > h3 {
+  display: none; // no "Graph" label above the hero
+}
+
+.center .graph > .graph-outer {
+  height: 66vh;
+  min-height: 520px;
+  border: 1px solid #1b1b1b;
+  border-radius: 12px;
+  background: radial-gradient(circle at 50% 45%, #150608 0%, #000000 68%);
+  margin: 0;
+}
+
+// the fullscreen (Ctrl/Cmd+G) view keeps the same black stage
+.graph > .global-graph-outer > .global-graph-container {
+  background-color: #000000;
+  border-color: #1b1b1b;
+}
+
+// ---- graph colours: red, not blue ---------------------------------------
+:where(.graph-view.color-fill) {
+  color: #b03a45;
+}
+
+:where(.graph-view.color-fill-focused) {
+  color: #ff2d3f;
+}
+
+:where(.graph-view.color-fill-tag) {
+  color: #ff6b74;
+}
+
+:where(.graph-view.color-line) {
+  color: #4a1a20;
+}
+
+:where(.graph-view.color-line-highlight) {
+  color: #ff2d3f;
+}
+
+// ---- chrome -------------------------------------------------------------
+.sidebar {
+  border-color: #141414;
+}
+
+// sidebar navigation is text, not a wall of red: red is the accent, not the ink
+.explorer a,
+.recent-notes a,
+.page-title a {
+  color: var(--darkgray);
+  text-decoration: none;
+}
+
+.explorer a:hover,
+.recent-notes a:hover,
+.page-title a:hover {
+  color: var(--secondary);
+}
+
+// the notes list under the explorer should read like a list, not a link dump
+.recent-notes ul {
+  margin: 0.3rem 0 0 0.6rem;
+  padding: 0;
+  list-style: none;
+}
+
+.recent-notes li {
+  margin: 0 0 0.35rem 0;
+  line-height: 1.25;
+  font-size: 0.95rem;
+}
+
+// red links on hover only — keeps long notes readable
+a:hover {
+  color: #ff6b74;
+}
+
+::selection {
+  background: #ff2d3f;
+  color: #000000;
+}
+
+// ---- editing affordances ------------------------------------------------
+.edit-bar {
+  margin: 2.2rem 0 0.5rem;
+  padding: 0.7rem 0.9rem;
+  border: 1px solid #1b1b1b;
+  border-left: 2px solid var(--secondary);
+  border-radius: 8px;
+  font-size: 0.9rem;
+  color: var(--gray);
+  display: flex;
+  gap: 0.6rem;
+  flex-wrap: wrap;
+  align-items: center;
+}
+
+.edit-bar a {
+  color: var(--darkgray);
+  text-decoration: none;
+  border-bottom: 1px dotted #333;
+}
+
+.edit-bar a:hover {
+  color: var(--secondary);
+  border-bottom-color: var(--secondary);
+}
+
+.edit-bar .sep {
+  color: #333;
+}
